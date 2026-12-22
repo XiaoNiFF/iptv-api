@@ -814,4 +814,4 @@ CCTV-15,https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231
 射雕英雄传,https://live.ottiptv.cc/huya/23824164
 
 🕘️更新时间,#genre#
-2026-12-22 04:38:48,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+2026-12-22 11:58:29,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
