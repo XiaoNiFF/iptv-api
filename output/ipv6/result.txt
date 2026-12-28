@@ -598,7 +598,6 @@ CETV-4,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/mig
 黑龙江少儿,https://ls.qingting.fm/live/4972/64k.m3u8
 黑龙江少儿,https://stream1.freetv.fun/hei-long-jiang-shao-er-8.m3u8
 黑龙江新闻,https://ls.qingting.fm/live/4974/64k.m3u8
-黑龙江新闻,https://fenghuang.tv12.xyz/66.m3u8
 黑龙江新闻,https://stream1.freetv.fun/hei-long-jiang-xin-wen-9.m3u8
 黑龙江新闻,http://ls.qingting.fm/live/4974/64k.m3u8
 哈尔滨新闻综合,https://stream1.freetv.fun/ha-er-bin-xin-wen-zong-he-4.m3u8
@@ -789,4 +788,4 @@ CCTV-15,https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231
 射雕英雄传,https://live.ottiptv.cc/huya/23824164
 
 🕘️更新时间,#genre#
-2026-12-28 01:48:52,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
+2026-12-28 10:55:23,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8
